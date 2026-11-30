@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 const letters = ['අ', 'ආ', 'ඇ', 'ඉ', 'උ', 'ක', 'ග', 'ම', 'ස', 'ත', 'ය', 'ර']
 
@@ -24,8 +25,8 @@ export default function Hero() {
                 </motion.p>
                 <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: 0.8 }}
                     className="mt-10 flex gap-4 justify-center flex-wrap">
-                    <a href="#register" className="px-8 py-3 rounded-full bg-gradient-to-r from-brand-500 to-pink-500 font-semibold hover:scale-105 transition shadow-lg shadow-brand-500/40">දැන්ම ලියාපදිංචි වන්න</a>
-                    <a href="#classes" className="px-8 py-3 rounded-full glass hover:bg-white/10 transition">පන්ති බලන්න</a>
+                    <Link to="/login" className="px-8 py-3 rounded-full bg-gradient-to-r from-brand-500 to-pink-500 font-semibold hover:scale-105 transition shadow-lg shadow-brand-500/40">පන්තියට එක්වන්න</Link>
+                    <button onClick={() => document.getElementById('classes')?.scrollIntoView({ behavior: 'smooth' })} className="px-8 py-3 rounded-full glass hover:bg-white/10 transition">පන්ති බලන්න</button>
                 </motion.div>
             </div>
         </section>

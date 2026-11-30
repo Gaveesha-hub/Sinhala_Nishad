@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { CLASSES } from '../config'
@@ -30,7 +31,7 @@ export default function Classes() {
                                 <p className="text-white/60 text-sm">🗓 {c.schedule}</p>
                                 <p className="text-white/60 text-sm">💰 {c.fee} / මාසයකට</p>
                                 <p className="text-sm">{c.mode === 'both' ? '💻 Online + 🏫 Physical' : c.mode === 'online' ? '💻 Online' : '🏫 Physical'}</p>
-                                <a href="#register" className="inline-block mt-3 text-gold hover:underline">ලියාපදිංචි වන්න →</a>
+                                <Link to="/portal" className="inline-block mt-3 text-gold hover:underline">පන්තියට එක්වන්න →</Link>
                             </div>
                         </motion.div>
                     ))}
